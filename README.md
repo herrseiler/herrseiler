@@ -1,10 +1,10 @@
 ### Hi there 👋
 
-As a career changer in the IT industry, I took my first steps in the area of web development and in the support of software and online solutions in the late 1990s. Since then I have experienced the evolution of the Internet up close. I like to remember the static HTML pages that I encoded in a simple text editor. Later followed the introduction of dynamic websites with server side scripting in PHP, which opened up new possibilities for me. Today, various web frameworks are my constant companions and the basis for the implementation of my online projects.
+Since I switched into IT as a career changer in the late 1990s, I have experienced the evolution of the web first-hand, from the very first static websites to today's AI-powered solutions. What drives me is genuine curiosity: I want to understand how new things work and find out how they can help people and businesses move forward.
 
-For several years I have specialized in the field of WordPress development and have already successfully implemented numerous websites. I love to realize demanding projects according to template or "from scratch" first as wireframe or as design and then finally in the front-end semantic and search engine optimized.
+Over more than 20 years in web development, UX/UI design, online marketing and project management, I have guided numerous projects, from the initial idea through concept and design to a successful go-live. This allows me to keep the big picture in view without losing sight of the details.
 
-My skills and many years of experience as a webmaster, front-end developer and online marketer pay off in dealing with customers and their needs. As a passionate and creative web developer, <body> builder and confessing page weight watcher, I am always looking for new challenges. 
+I think in solutions rather than problems and work pragmatically, with a clear focus on real value. Technical understanding, a feel for design and the targeted use of AI complement each other in my work. Open-minded and flexible, I embrace new approaches and look forward to every challenge that helps me grow. 
 
 
 
